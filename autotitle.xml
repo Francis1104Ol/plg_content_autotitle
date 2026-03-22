@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="plugin" version="4.3" method="upgrade">
+    <name>PLG_CONTENT_AUTOTITLE</name>
+    <author>Francis</author>
+    <version>1.0.0</version>
+    <description>Automatically sets article title via AJAX from a plugin parameter</description>
+
+    <files>
+        <filename plugin="autotitle">autotitle.php</filename>
+    </files>
+
+    <config>
+        <fields name="params">
+            <fieldset name="basic">
+                <field
+                    name="default_title"
+                    type="text"
+                    label="Default Title"
+                    description="Title to set for new articles"
+                    default="My Default Title"
+                />
+            </fieldset>
+        </fields>
+    </config>
+</extension>
